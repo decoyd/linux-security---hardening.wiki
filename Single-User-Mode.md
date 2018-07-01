@@ -2,7 +2,7 @@ Boot into Single User Mode - reboot, e to edit bootloader, find linux16 command 
 		
 How to secure BootLoader -
 
-`#Vim /etc/grub.d/40_custom`
+`#Vim /etc/grub.d/40_custom
 Set supertusers “root”
 Password root welcome
 :wq!
